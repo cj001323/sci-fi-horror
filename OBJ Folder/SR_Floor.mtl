@@ -1,22 +1,2 @@
 # Blender 5.0.1 MTL File: 'SS_NormalsFixed.blend'
 # www.blender.org
-
-newmtl RustyMetal
-Ka 0.163636 0.163636 0.163636
-Ks 0.500000 0.500000 0.500000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
-map_Kd C:/Users/twinm/OneDrive/Documents/BlenderTextures/rusty-metal-bl/rusty-metal-bl/rusty-metal_albedo.png
-map_Ns C:/Program Files/OneDrive/Documents/BlenderTextures/rusty-metal-bl/rusty-metal-bl/rusty-metal_roughness.png
-
-newmtl RustyMetal.001
-Ka 0.163636 0.163636 0.163636
-Ks 0.500000 0.500000 0.500000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
-map_Kd C:/Users/twinm/OneDrive/Documents/BlenderTextures/rusty-metal-bl/rusty-metal-bl/rusty-metal_albedo.png
-map_Ns C:/Program Files/OneDrive/Documents/BlenderTextures/rusty-metal-bl/rusty-metal-bl/rusty-metal_roughness.png
