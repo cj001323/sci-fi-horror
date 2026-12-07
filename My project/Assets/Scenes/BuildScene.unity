@@ -1110,6 +1110,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7635826562936255635, guid: 6e9266eeac782cb4480b99dae0e5b306, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: cd696d415361f3d4e88b8c7d92d46b85, type: 2}
     - target: {fileID: 919132149155446097, guid: 6e9266eeac782cb4480b99dae0e5b306, type: 3}
       propertyPath: m_Name
       value: PR_Floor
@@ -1405,6 +1409,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7635826562936255635, guid: ff7819e8c659e9249b03a3f468527cf4, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c4c2d35dc6647bc45ae8acb73d57b620, type: 2}
+    - target: {fileID: -7635826562936255635, guid: ff7819e8c659e9249b03a3f468527cf4, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c4c2d35dc6647bc45ae8acb73d57b620, type: 2}
     - target: {fileID: 919132149155446097, guid: ff7819e8c659e9249b03a3f468527cf4, type: 3}
       propertyPath: m_Name
       value: Eng_Walls
