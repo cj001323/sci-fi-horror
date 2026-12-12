@@ -7,9 +7,12 @@ public class EscapeTrigger : MonoBehaviour
 
     private bool escaped = false;
 
-    void Start()
+    void Awake()
     {
-        escapedText.SetActive(false);
+        if (escapedText != null)
+        {
+            escapedText.SetActive(false);
+        }
     }
 
     private void OnTriggerEnter(Collider other)
