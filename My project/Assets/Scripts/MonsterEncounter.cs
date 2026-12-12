@@ -70,11 +70,11 @@ public class MonsterEncounter : MonoBehaviour
 
     IEnumerator EncounterSequence()
     {
-        // Make the front barrier appear
+   
         if (frontTendrilBarrier != null)
             frontTendrilBarrier.SetActive(true);
 
-        // Raise side walls
+  
         for (int i = 0; i < leftWalls.Length; i++)
         {
             Vector3 target =
@@ -93,7 +93,7 @@ public class MonsterEncounter : MonoBehaviour
 
         yield return new WaitForSeconds(wallAnimationSpeed);
 
-        // Raise front tendril
+
         Vector3 frontRiseTarget =
             frontStartingPosition + Vector3.up * wallRiseHeight;
 
@@ -101,13 +101,13 @@ public class MonsterEncounter : MonoBehaviour
             MoveObject(frontWall, frontRiseTarget)
         );
 
-        // Reveal monster
+
         if (monster != null)
             monster.SetActive(true);
 
         yield return new WaitForSeconds(monsterWaitTime);
 
-        // Lower front tendril
+
         Vector3 frontLowerTarget =
             frontStartingPosition - Vector3.up * frontWallLowerDistance;
 
@@ -115,11 +115,11 @@ public class MonsterEncounter : MonoBehaviour
             MoveObject(frontWall, frontLowerTarget)
         );
 
-        // Remove barrier after tendril finishes lowering
+  
         if (frontTendrilBarrier != null)
             frontTendrilBarrier.SetActive(false);
 
-        // Start monster chase
+  
         if (monsterChase != null)
             monsterChase.BeginChase();
     }

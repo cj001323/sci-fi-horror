@@ -10,7 +10,7 @@ public class MonsterChase : MonoBehaviour
     private Vector3 chaseDirection;
     private bool isChasing = false;
 
-    // Called by the encounter controller
+    
     public void BeginChase()
     {
         if (player == null) return;
