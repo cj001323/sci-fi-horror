@@ -16,6 +16,10 @@ public class ChaseBarrierTrigger : MonoBehaviour
     [Header("Escape Trigger")]
     public GameObject escapeTrigger;
 
+    [Header("Chase Music")]
+    public AudioSource mainMusic;
+    public AudioSource chaseMusic;
+
     private bool activated = false;
 
     void Start()
@@ -31,9 +35,10 @@ public class ChaseBarrierTrigger : MonoBehaviour
         monsterEncounter.gameObject.SetActive(false);
 
         if (escapeTrigger != null)
-        {
             escapeTrigger.SetActive(false);
-        }
+
+        if (chaseMusic != null)
+            chaseMusic.Stop();
     }
 
     void OnTriggerEnter(Collider other)
@@ -54,9 +59,14 @@ public class ChaseBarrierTrigger : MonoBehaviour
             monsterEncounter.gameObject.SetActive(true);
 
             if (escapeTrigger != null)
-            {
                 escapeTrigger.SetActive(true);
-            }
+
+            // Switch music
+            if (mainMusic != null)
+                mainMusic.Stop();
+
+            if (chaseMusic != null)
+                chaseMusic.Play();
         }
     }
 }
